@@ -2,7 +2,6 @@ const container = document.getElementById('user-container');
 const errorMessage = document.getElementById('error-message');
 const reloadBtn = document.getElementById('reload-btn');
 
-// Function to fetch and display users
 function fetchUsers() {
   container.innerHTML = ""; 
   errorMessage.textContent = "";
@@ -30,9 +29,6 @@ function fetchUsers() {
       errorMessage.textContent = "Error fetching data: " + error.message;
     });
 }
-
-// Load users on page load
 fetchUsers();
 
-// Reload button handler
 reloadBtn.addEventListener("click", fetchUsers);
