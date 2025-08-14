@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  background:white;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+#user-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.user-card {
+  background: rgb(226, 226, 226);
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  flex: 1;
+  max-width: 300px;
+}
+
+.user-card h2 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: blue;
+}
+
+.user-card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color:black;
+}
+
+#reload-btn {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background:blue;
+  color: white;
+}
+
+#reload-btn:hover {
+  background:rgb(126, 126, 255);
+}
+
+#error-message {
+  text-align: center;
+  color: red;
+  margin-top: 10px;
+}
